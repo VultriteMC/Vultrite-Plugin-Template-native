@@ -12,7 +12,7 @@ const ALIAS: &str = "nping";
 static SEND_MESSAGE: OnceLock<SendMessage> = OnceLock::new();
 
 #[unsafe(no_mangle)]
-pub static VULTRITE_API_VERSION: u32 = 10;
+pub static VULTRITE_API_VERSION: u32 = 11;
 
 #[unsafe(no_mangle)]
 pub static SERVER_METADATA: Metadata = Metadata {

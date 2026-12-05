@@ -1,6 +1,6 @@
 # Vultrite Native Plugin Template
 
-A Rust template for native [Vultrite](https://github.com/VultriteMC/Vultrite) plugins using C ABI v10. The example adds `/nativeping` and `/nping` for players and replies in chat.
+A Rust template for native [Vultrite](https://github.com/VultriteMC/Vultrite) plugins using C ABI v11. The example adds `/nativeping` and `/nping` for players and replies in chat.
 
 ```sh
 git clone https://github.com/VultriteMC/Vultrite-Plugin-Template-native.git
